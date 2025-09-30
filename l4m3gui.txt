@@ -1,0 +1,541 @@
+-- Gui to Lua
+-- Version: 3.2
+
+-- Instances:
+
+local l4m3gui = Instance.new("ScreenGui")
+local Frame = Instance.new("Frame")
+local TextLabel = Instance.new("TextLabel")
+local TextButton = Instance.new("TextButton")
+local TextButton_2 = Instance.new("TextButton")
+local TextButton_3 = Instance.new("TextButton")
+local TextButton_4 = Instance.new("TextButton")
+local TextButton_5 = Instance.new("TextButton")
+local TextButton_6 = Instance.new("TextButton")
+local TextButton_7 = Instance.new("TextButton")
+local TextButton_8 = Instance.new("TextButton")
+local TextButton_9 = Instance.new("TextButton")
+local TextButton_10 = Instance.new("TextButton")
+
+--Properties:
+
+l4m3gui.Name = "l4m3gui"
+l4m3gui.Parent = game.Players.LocalPlayer:WaitForChild("PlayerGui")
+l4m3gui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+
+Frame.Parent = l4m3gui
+Frame.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+Frame.BorderColor3 = Color3.fromRGB(0, 145, 255)
+Frame.BorderSizePixel = 5
+Frame.Position = UDim2.new(0.379508197, 0, 0.470012248, 0)
+Frame.Size = UDim2.new(0, 599, 0, 309)
+
+TextLabel.Parent = Frame
+TextLabel.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+TextLabel.BorderColor3 = Color3.fromRGB(0, 145, 255)
+TextLabel.BorderSizePixel = 5
+TextLabel.Position = UDim2.new(-0.00112614443, 0, -0.00247972598, 0)
+TextLabel.Size = UDim2.new(0, 599, 0, 50)
+TextLabel.Font = Enum.Font.SourceSans
+TextLabel.Text = "l4m3b0yyy's gui v2"
+TextLabel.TextColor3 = Color3.fromRGB(255, 255, 255)
+TextLabel.TextSize = 49.000
+
+TextButton.Parent = Frame
+TextButton.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+TextButton.BorderColor3 = Color3.fromRGB(0, 145, 255)
+TextButton.BorderSizePixel = 3
+TextButton.Position = UDim2.new(0.0200333893, 0, 0.207119748, 0)
+TextButton.Size = UDim2.new(0, 139, 0, 40)
+TextButton.Font = Enum.Font.SourceSans
+TextButton.Text = "decal spam"
+TextButton.TextColor3 = Color3.fromRGB(255, 255, 255)
+TextButton.TextSize = 14.000
+
+TextButton_2.Parent = TextButton
+TextButton_2.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+TextButton_2.BorderColor3 = Color3.fromRGB(0, 145, 255)
+TextButton_2.BorderSizePixel = 3
+TextButton_2.Position = UDim2.new(-0.00488808192, 0, 1.575647, 0)
+TextButton_2.Size = UDim2.new(0, 139, 0, 40)
+TextButton_2.Font = Enum.Font.SourceSans
+TextButton_2.Text = "skybox"
+TextButton_2.TextColor3 = Color3.fromRGB(255, 255, 255)
+TextButton_2.TextSize = 14.000
+
+TextButton_3.Parent = TextButton_2
+TextButton_3.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+TextButton_3.BorderColor3 = Color3.fromRGB(0, 145, 255)
+TextButton_3.BorderSizePixel = 3
+TextButton_3.Position = UDim2.new(-0.00488808192, 0, 1.55064702, 0)
+TextButton_3.Size = UDim2.new(0, 139, 0, 40)
+TextButton_3.Font = Enum.Font.SourceSans
+TextButton_3.Text = "particles"
+TextButton_3.TextColor3 = Color3.fromRGB(255, 255, 255)
+TextButton_3.TextSize = 14.000
+
+TextButton_4.Parent = TextButton_3
+TextButton_4.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+TextButton_4.BorderColor3 = Color3.fromRGB(0, 145, 255)
+TextButton_4.BorderSizePixel = 3
+TextButton_4.Position = UDim2.new(0.00950040761, 0, 1.450647, 0)
+TextButton_4.Size = UDim2.new(0, 139, 0, 40)
+TextButton_4.Font = Enum.Font.SourceSans
+TextButton_4.Text = "jim carrey"
+TextButton_4.TextColor3 = Color3.fromRGB(255, 255, 255)
+TextButton_4.TextSize = 14.000
+
+TextButton_5.Parent = TextButton_4
+TextButton_5.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+TextButton_5.BorderColor3 = Color3.fromRGB(0, 145, 255)
+TextButton_5.BorderSizePixel = 3
+TextButton_5.Position = UDim2.new(1.20708394, 0, -4.59288025, 0)
+TextButton_5.Size = UDim2.new(0, 139, 0, 40)
+TextButton_5.Font = Enum.Font.SourceSans
+TextButton_5.Text = "noot noot"
+TextButton_5.TextColor3 = Color3.fromRGB(255, 255, 255)
+TextButton_5.TextSize = 14.000
+
+TextButton_6.Parent = TextButton_5
+TextButton_6.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+TextButton_6.BorderColor3 = Color3.fromRGB(0, 145, 255)
+TextButton_6.BorderSizePixel = 3
+TextButton_6.Position = UDim2.new(-0.00154915126, 0, 1.5821197, 0)
+TextButton_6.Size = UDim2.new(0, 139, 0, 40)
+TextButton_6.Font = Enum.Font.SourceSans
+TextButton_6.Text = "disco"
+TextButton_6.TextColor3 = Color3.fromRGB(255, 255, 255)
+TextButton_6.TextSize = 14.000
+
+TextButton_7.Parent = TextButton_6
+TextButton_7.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+TextButton_7.BorderColor3 = Color3.fromRGB(0, 145, 255)
+TextButton_7.BorderSizePixel = 3
+TextButton_7.Position = UDim2.new(-0.00154915126, 0, 1.5821197, 0)
+TextButton_7.Size = UDim2.new(0, 139, 0, 40)
+TextButton_7.Font = Enum.Font.SourceSans
+TextButton_7.Text = "jumpscare"
+TextButton_7.TextColor3 = Color3.fromRGB(255, 255, 255)
+TextButton_7.TextSize = 14.000
+
+TextButton_8.Parent = TextButton_7
+TextButton_8.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+TextButton_8.BorderColor3 = Color3.fromRGB(0, 145, 255)
+TextButton_8.BorderSizePixel = 3
+TextButton_8.Position = UDim2.new(-0.00154915126, 0, 1.40711975, 0)
+TextButton_8.Size = UDim2.new(0, 139, 0, 40)
+TextButton_8.Font = Enum.Font.SourceSans
+TextButton_8.Text = "kai cenat"
+TextButton_8.TextColor3 = Color3.fromRGB(255, 255, 255)
+TextButton_8.TextSize = 14.000
+
+TextButton_9.Parent = TextButton_8
+TextButton_9.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+TextButton_9.BorderColor3 = Color3.fromRGB(0, 145, 255)
+TextButton_9.BorderSizePixel = 3
+TextButton_9.Position = UDim2.new(1.31499755, 0, -4.56788015, 0)
+TextButton_9.Size = UDim2.new(0, 139, 0, 40)
+TextButton_9.Font = Enum.Font.SourceSans
+TextButton_9.Text = "snoop dogg"
+TextButton_9.TextColor3 = Color3.fromRGB(255, 255, 255)
+TextButton_9.TextSize = 14.000
+
+TextButton_10.Parent = TextButton_9
+TextButton_10.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+TextButton_10.BorderColor3 = Color3.fromRGB(0, 145, 255)
+TextButton_10.BorderSizePixel = 3
+TextButton_10.Position = UDim2.new(-0.00154915126, 0, 1.55711973, 0)
+TextButton_10.Size = UDim2.new(0, 139, 0, 40)
+TextButton_10.Font = Enum.Font.SourceSans
+TextButton_10.Text = "luigi"
+TextButton_10.TextColor3 = Color3.fromRGB(255, 255, 255)
+TextButton_10.TextSize = 14.000
+
+-- Scripts:
+
+local function LIOFMQJ_fake_script() -- TextButton_4.jim carrey 
+	local script = Instance.new('LocalScript', TextButton_4)
+
+	local button = script.Parent
+	
+	button.MouseButton1Click:Connect(function()
+	    for k, v in game.Players:GetChildren() do
+	        if v.Character and v.Character:FindFirstChild("Head") then
+	            local gui1 = Instance.new("BillboardGui")
+	            gui1.Parent = v.Character.Head
+	            gui1.Adornee = v.Character.Head
+	            gui1.Size = UDim2.new(2.5, 0, 2.5, 0)
+	            gui1.StudsOffset = Vector3.new(0, 0.2, 0)
+	            gui1.AlwaysOnTop = true
+	
+	            local text1 = Instance.new("ImageLabel")
+	            text1.Image = "http://www.roblox.com/asset/?id=84739687617017"
+	            text1.Size = UDim2.new(1, 0, 1, 0)
+	            text1.Position = UDim2.new(0, 0, 0, 0)
+	            text1.BackgroundTransparency = 1
+	            text1.Parent = gui1
+	
+	            v.Character.Head.Transparency = 1
+	        end
+	    end
+	end)
+	
+	
+end
+coroutine.wrap(LIOFMQJ_fake_script)()
+local function RGOZSR_fake_script() -- TextButton_5.noot noot 
+	local script = Instance.new('LocalScript', TextButton_5)
+
+	local button = script.Parent
+	local didpingu = false
+	
+	button.MouseButton1Click:Connect(function()
+	    if didpingu == false then
+	        didpingu = true
+	        local msg = Instance.new("Message", workspace)
+	        msg.Text = "made by your mother/j (NOT MINE!!!!)"
+	        task.wait(2)
+	        msg:Destroy()
+	        local pingudecal = "http://www.roblox.com/asset/?id=382332426"
+	        for k, v in game.Players:GetChildren() do
+	            if v:IsA("Player") then
+	                local nooties = Instance.new("Sound", workspace)
+	                nooties.SoundId = "http://www.roblox.com/asset/?id=142912516"
+	                nooties.Volume = 1
+	                nooties.Looped = true
+	                nooties:Play()
+	            end
+	        end
+	        task.wait(12)
+	        local Sky = Instance.new("Sky", game.Lighting)
+	        Sky.SkyboxBk = pingudecal
+	        Sky.SkyboxDn = pingudecal
+	        Sky.SkyboxFt = pingudecal
+	        Sky.SkyboxLf = pingudecal
+	        Sky.SkyboxRt = pingudecal
+	        Sky.SkyboxUp = pingudecal
+	
+	        local function modelasd()
+	            for k, v in workspace:GetChildren() do
+	                if v:IsA("Model") then
+	                    for a_k, a in v:GetChildren() do
+	                        local top = Instance.new("Decal", a)
+	                        top.Face = "Top"
+	                        top.Texture = pingudecal
+	                        local btm = Instance.new("Decal", a)
+	                        btm.Face = "Bottom"
+	                        btm.Texture = pingudecal
+	                        local lft = Instance.new("Decal", a)
+	                        lft.Face = "Left"
+	                        lft.Texture = pingudecal
+	                        local rft = Instance.new("Decal", a)
+	                        rft.Face = "Right"
+	                        rft.Texture = pingudecal
+	                        local frnt = Instance.new("Decal", a)
+	                        frnt.Face = "Front"
+	                        frnt.Texture = pingudecal
+	                        local bk = Instance.new("Decal", a)
+	                        bk.Face = "Back"
+	                        bk.Texture = pingudecal
+	                        local VTest = Instance.new("ParticleEmitter")
+	                        VTest.Parent = a
+	                        VTest.Texture = pingudecal
+	                        VTest.Speed = NumberRange.new(200)
+	                        VTest.Rate = 200
+	                        VTest.Size = NumberSequence.new(10000, 10000)
+	                        VTest.Lifetime = NumberRange.new(1000)
+	                        local pepe = coroutine.create(function()
+	                            while task.wait() do
+	                                local Explosion = Instance.new("Explosion", a)
+	                                Explosion.BlastRadius = 10000
+	                            end
+	                        end)
+	                        coroutine.resume(pepe)
+	                    end
+	                end
+	            end
+	        end
+	
+	        local function partasd()
+	            for k, a in workspace:GetChildren() do
+	                local top = Instance.new("Decal", a)
+	                top.Face = "Top"
+	                top.Texture = pingudecal
+	                local btm = Instance.new("Decal", a)
+	                btm.Face = "Bottom"
+	                btm.Texture = pingudecal
+	                local lft = Instance.new("Decal", a)
+	                lft.Face = "Left"
+	                lft.Texture = pingudecal
+	                local rft = Instance.new("Decal", a)
+	                rft.Face = "Right"
+	                rft.Texture = pingudecal
+	                local frnt = Instance.new("Decal", a)
+	                frnt.Face = "Front"
+	                frnt.Texture = pingudecal
+	                local bk = Instance.new("Decal", a)
+	                bk.Face = "Back"
+	                bk.Texture = pingudecal
+	                local VTest = Instance.new("ParticleEmitter")
+	                VTest.Parent = a
+	                VTest.Texture = pingudecal
+	                VTest.Speed = NumberRange.new(200)
+	                VTest.Rate = 200
+	                VTest.Lifetime = NumberRange.new(1000)
+	                VTest.Size = NumberSequence.new(10000, 10000)
+	                local pepe = coroutine.create(function()
+	                    while task.wait() do
+	                        if a.Name ~= "Head" and a.Name ~= "Torso" and a.Name ~= "Left Arm" and a.Name ~= "Right Arm" and a.Name ~= "Left Leg" and a.Name ~= "Right Leg" then
+	                            local Explosion = Instance.new("Explosion", a)
+	                            Explosion.BlastRadius = 10000
+	                        end
+	                    end
+	                end)
+	                coroutine.resume(pepe)
+	            end
+	        end
+	
+	        partasd()
+	        modelasd()
+	    else
+	        warn("Already Ran! Did not execute the script!")
+	    end
+	end)
+	
+	
+end
+coroutine.wrap(RGOZSR_fake_script)()
+local function JSLR_fake_script() -- TextButton_8.kaipartciles 
+	local script = Instance.new('LocalScript', TextButton_8)
+
+	script.Parent.MouseButton1Down:Connect(function()
+		for _, obj in pairs(workspace:GetDescendants()) do
+			if obj:IsA("BasePart") then
+				local particle = Instance.new("ParticleEmitter")
+				particle.Texture = "rbxassetid://117481288279884" -- your id is here
+				particle.Rate = 100
+				particle.Lifetime = NumberRange.new(2, 5)
+				particle.Speed = NumberRange.new(3, 7)
+				particle.Parent = obj
+				particle.SpreadAngle = Vector2.new(360, 360)
+			end
+		end
+	end)
+end
+coroutine.wrap(JSLR_fake_script)()
+local function VVLYCXK_fake_script() -- TextButton_9.snoop 
+	local script = Instance.new('LocalScript', TextButton_9)
+
+	local button = script.Parent
+	
+	button.MouseButton1Click:Connect(function()
+		for k, v in game.Players:GetChildren() do
+			if v.Character and v.Character:FindFirstChild("Head") then
+				local gui1 = Instance.new("BillboardGui")
+				gui1.Parent = v.Character.Head
+				gui1.Adornee = v.Character.Head
+				gui1.Size = UDim2.new(2.5, 0, 2.5, 0)
+				gui1.StudsOffset = Vector3.new(0, 0.2, 0)
+				gui1.AlwaysOnTop = true
+	
+				local text1 = Instance.new("ImageLabel")
+				text1.Image = "http://www.roblox.com/asset/?id=125148536957515"
+				text1.Size = UDim2.new(1, 0, 1, 0)
+				text1.Position = UDim2.new(0, 0, 0, 0)
+				text1.BackgroundTransparency = 1
+				text1.Parent = gui1
+	
+				v.Character.Head.Transparency = 1
+			end
+		end
+	end)
+	
+	
+end
+coroutine.wrap(VVLYCXK_fake_script)()
+local function IIUMSHT_fake_script() -- TextButton_10.weegee 
+	local script = Instance.new('LocalScript', TextButton_10)
+
+	local button = script.Parent
+	
+	button.MouseButton1Click:Connect(function()
+		for k, v in game.Players:GetChildren() do
+			if v.Character and v.Character:FindFirstChild("Head") then
+				local gui1 = Instance.new("BillboardGui")
+				gui1.Parent = v.Character.Head
+				gui1.Adornee = v.Character.Head
+				gui1.Size = UDim2.new(2.5, 0, 2.5, 0)
+				gui1.StudsOffset = Vector3.new(0, 0.2, 0)
+				gui1.AlwaysOnTop = true
+	
+				local text1 = Instance.new("ImageLabel")
+				text1.Image = "http://www.roblox.com/asset/?id=7131464000"
+				text1.Size = UDim2.new(1, 0, 1, 0)
+				text1.Position = UDim2.new(0, 0, 0, 0)
+				text1.BackgroundTransparency = 1
+				text1.Parent = gui1
+	
+				v.Character.Head.Transparency = 1
+			end
+		end
+	end)
+	
+	
+end
+coroutine.wrap(IIUMSHT_fake_script)()
+local function WIKEHKK_fake_script() -- TextButton_7.jumpscare 
+	local script = Instance.new('LocalScript', TextButton_7)
+
+	local button = script.Parent
+	
+	button.MouseButton1Click:Connect(function()
+	    local player = game.Players.LocalPlayer
+	    if player and player:FindFirstChild("PlayerGui") and not player.PlayerGui:FindFirstChild("Screamer") then
+	        local newgui = Instance.new("ScreenGui", player.PlayerGui)
+	        newgui.Name = "Screamer"
+	        local newimage = Instance.new("ImageLabel", newgui)
+	        newimage.Image = "rbxassetid://86561677975072"
+	        newimage.Size = UDim2.new(1, 0, 1, 0)
+	        newimage.Position = UDim2.new(0, 0, 0, 0)
+	        newimage.BackgroundTransparency = 1
+	
+	        local s = Instance.new("Sound", newgui)
+	        s.SoundId = "rbxassetid://6018028320"
+	        s.Volume = 10
+	        s.Looped = true
+	        s:Play()
+	
+	        print("Screamed " .. player.Name)
+	        task.wait(9.4)
+	        newgui:Destroy()
+	    end
+	end)
+	
+	
+end
+coroutine.wrap(WIKEHKK_fake_script)()
+local function VUGT_fake_script() -- TextButton_6.disco 
+	local script = Instance.new('LocalScript', TextButton_6)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		local Lighting = game:GetService("Lighting")
+		local ColorCorrection = Instance.new("ColorCorrectionEffect", Lighting)
+	
+		function zigzag(X) 
+			return math.acos(math.cos(X*math.pi))/math.pi
+		end
+	
+		Counter = 0
+	
+		Lighting.TimeOfDay = "15:00"
+	
+		while wait(0.1) do 
+			ColorCorrection.TintColor = Color3.fromHSV(zigzag(Counter),1,1)
+			Lighting.Ambient = Color3.fromHSV(zigzag(Counter),1,1)
+			Counter += 0.01
+		end
+	end)
+end
+coroutine.wrap(VUGT_fake_script)()
+local function MZFQP_fake_script() -- TextButton_3.particles 
+	local script = Instance.new('LocalScript', TextButton_3)
+
+	script.Parent.MouseButton1Down:Connect(function()
+		for _, obj in pairs(workspace:GetDescendants()) do
+			if obj:IsA("BasePart") then
+				local particle = Instance.new("ParticleEmitter")
+				particle.Texture = "rbxassetid://86561677975072" -- your id is here
+				particle.Rate = 100
+				particle.Lifetime = NumberRange.new(2, 5)
+				particle.Speed = NumberRange.new(3, 7)
+				particle.Parent = obj
+				particle.SpreadAngle = Vector2.new(360, 360)
+			end
+		end
+	end)
+end
+coroutine.wrap(MZFQP_fake_script)()
+local function WIOOZ_fake_script() -- TextButton_2.skybox 
+	local script = Instance.new('LocalScript', TextButton_2)
+
+	local button = script.Parent
+	
+	button.MouseButton1Click:Connect(function()
+	    -- Remove existing skybox if present
+	    for k, v in game.Lighting:GetChildren() do
+	        if v:IsA("Sky") then
+	            v:Destroy()
+	        end
+	    end
+	
+	    -- Create new skybox
+	    local s = Instance.new("Sky")
+	    s.Name = "SKY"
+	    s.SkyboxBk = "rbxassetid://86561677975072"
+	    s.SkyboxDn = "rbxassetid://86561677975072"
+	    s.SkyboxFt = "rbxassetid://86561677975072"
+	    s.SkyboxLf = "rbxassetid://86561677975072"
+	    s.SkyboxRt = "rbxassetid://86561677975072"
+	    s.SkyboxUp = "rbxassetid://86561677975072"
+	    s.Parent = game.Lighting
+	end)
+	
+	
+end
+coroutine.wrap(WIOOZ_fake_script)()
+local function DITN_fake_script() -- TextButton.decal 
+	local script = Instance.new('LocalScript', TextButton)
+
+	function click()
+		function exPro(root)
+			for _, v in pairs(root:GetChildren()) do
+				if v:IsA("Decal") and v.Texture ~= "rbxassetid://86561677975072" then
+					v.Parent = nil
+				elseif v:IsA("BasePart") then
+					v.Material = "Plastic"
+					v.Transparency = 0
+					local One = Instance.new("Decal", v)
+					local Two = Instance.new("Decal", v)
+					local Three = Instance.new("Decal", v)
+					local Four = Instance.new("Decal", v)
+					local Five = Instance.new("Decal", v)
+					local Six = Instance.new("Decal", v)
+					One.Texture = "rbxassetid://86561677975072"
+					Two.Texture = "rbxassetid://86561677975072"
+					Three.Texture = "rbxassetid://86561677975072"
+					Four.Texture = "rbxassetid://86561677975072"
+					Five.Texture = "rbxassetid://86561677975072"
+					Six.Texture = "rbxassetid://86561677975072"--id here
+					One.Face = "Front"
+					Two.Face = "Back"
+					Three.Face = "Right"
+					Four.Face = "Left"
+					Five.Face = "Top"
+					Six.Face = "Bottom"
+				end
+				exPro(v)
+			end
+		end
+		function asdf(root)
+			for _, v in pairs(root:GetChildren()) do
+				asdf(v)
+			end
+		end
+		exPro(game.Workspace)
+		asdf(game.Workspace)
+	end
+	
+	script.Parent.MouseButton1Down:connect(click)
+end
+coroutine.wrap(DITN_fake_script)()
+local function FVPC_fake_script() -- l4m3gui.draggable frame 
+	local script = Instance.new('LocalScript', l4m3gui)
+
+	-- >> Rename frame to the frame you want to be draggable
+	
+	frame = script.Parent.Frame
+	frame.Draggable = true
+	frame.Active = true
+	frame.Selectable = true
+end
+coroutine.wrap(FVPC_fake_script)()
